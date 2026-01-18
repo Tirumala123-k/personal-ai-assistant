@@ -14,5 +14,5 @@ Supports voice input, text-to-speech output, Wikipedia knowledge, and OpenAI-pow
 
 ### 1. Clone repository
 ```bash
-git clone https://github.com/your-username/personal-ai-assistant.git
+git clone https://github.com/Tirumala123-k/personal-ai-assistant.git
 cd personal-ai-assistant
